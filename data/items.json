@@ -1,5 +1,70 @@
 [
  {
+  "id": "68b50727ffadc79e",
+  "source": "ck-wydarzenia",
+  "source_name": "Centrum Kultury",
+  "category": "kultura",
+  "title": "Grodziskie spotkania planszówkowe – Planszowy Grodzisk 12.12.2026",
+  "lead": "Zanim na dobre pochłonie nas przedświąteczny zgiełk, a ulice przykryje śnieg, rozgrzejmy się przed zimą podczas ostatniego w tym roku grania! W sobotę 12 grudnia zamykamy…",
+  "url": "https://www.centrumkultury.eu/wydarzenie/grodziskie-spotkania-planszowkowe-planszowy-grodzisk-12-12-2026/",
+  "published": "2026-11-30",
+  "fetched_at": "2026-11-30T15:27:25+00:00",
+  "event_date": "2026-12-12 11:00:00"
+ },
+ {
+  "id": "9eb1e0ecbe14df30",
+  "source": "ck-wydarzenia",
+  "source_name": "Centrum Kultury",
+  "category": "kultura",
+  "title": "Spektakl Teatralny „Klimakterium 2 czyli Menopauzy Szał”",
+  "lead": "Centrum Kultury · Zapraszamy 10 maja o godz. 19.00 do sali widowiskowej Centrum Kultury na spektakl „Klimakterium 2 czyli Menopauzy Szał” Wydawało nam się, że o klimakterium powiedzieliśmy już…",
+  "url": "https://www.centrumkultury.eu/wydarzenie/spektakl-teatralny-klimakterium-2-czyli-menopauzy-szal/",
+  "published": "2026-11-30",
+  "fetched_at": "2026-11-30T15:27:25+00:00",
+  "event_date": "2027-05-10 19:00:00"
+ },
+ {
+  "id": "435b04cfa5f05d66",
+  "source": "biblioteka",
+  "source_name": "Biblioteka Publiczna Gminy Grodzisk Mazowiecki",
+  "category": "kultura",
+  "title": "“Do perfekcji” w Dyskusyjnym Klubie Książki",
+  "lead": "Zapraszamy 8 grudnia, godz. 18:00. Biblioteka Główna. Wstęp wolny!",
+  "url": "https://biblioteka.grodzisk.pl/do-perfekcji-w-dyskusyjnym-klubie-ksiazki/",
+  "published": "2026-11-30",
+  "fetched_at": "2026-11-30T15:27:20+00:00",
+  "event_date": "",
+  "image": "https://biblioteka.grodzisk.pl/wp-content/uploads/2026/11/Instagram-post-DKK-8.12-scaled.jpg",
+  "article": {
+   "state": "published",
+   "file": "2026-11-30-dyskusyjny-klub-ksiazki-omowi-powiesc-do-perfekcji-vincenza-435b04.md"
+  }
+ },
+ {
+  "id": "e1f1b933c0b479c0",
+  "source": "powiat",
+  "source_name": "Powiat Grodziski",
+  "category": "powiat",
+  "title": "Szkolenie medycyny pola walki",
+  "lead": "",
+  "url": "https://www.powiat-grodziski.pl/aktualnosci/736/",
+  "published": "2026-11-30",
+  "fetched_at": "2026-11-30T15:27:18+00:00",
+  "event_date": "",
+  "image": "",
+  "photo_ai": {
+   "topic": "health",
+   "picks": [
+    "health-6",
+    "health-4"
+   ]
+  },
+  "article": {
+   "state": "published",
+   "file": "2026-11-30-szkolenie-z-taktycznej-pierwszej-pomocy-dla-przedstawicieli-e1f1b9.md"
+  }
+ },
+ {
   "id": "10b3c65e168545e8",
   "source": "ck-wydarzenia",
   "source_name": "Centrum Kultury",
@@ -423,7 +488,7 @@
   "source": "powiat",
   "source_name": "Powiat Grodziski",
   "category": "powiat",
-  "title": "11 nowych ratowników w powiecie grodziskim",
+  "title": "11 nowych ratowników w Powiecie Grodziskim",
   "lead": "",
   "url": "https://www.powiat-grodziski.pl/aktualnosci/732/",
   "published": "2026-11-24",

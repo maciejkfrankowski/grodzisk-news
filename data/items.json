@@ -1,5 +1,17 @@
 [
  {
+  "id": "bf0d6ed112dbe5f8",
+  "source": "ck-wydarzenia",
+  "source_name": "Centrum Kultury",
+  "category": "kultura",
+  "title": "The Met: Live in HD 2026–27- Parsifal Wagnera",
+  "lead": "Parsifal Wagnera – 5 czerwca 2027, 18:00 (365 min / w tym dwie przerwy) Głęboka filozoficzna refleksja nad współczuciem i pojednaniem, przedstawiająca średniowieczną historię…",
+  "url": "https://www.centrumkultury.eu/wydarzenie/the-met-live-in-hd-2026-27-parsifal-wagnera/",
+  "published": "2026-12-01",
+  "fetched_at": "2026-12-01T00:00:36+00:00",
+  "event_date": "2027-06-05 18:00:00"
+ },
+ {
   "id": "68b50727ffadc79e",
   "source": "ck-wydarzenia",
   "source_name": "Centrum Kultury",
@@ -776,7 +788,7 @@
   "url": "https://www.centrumkultury.eu/wydarzenie/wycieczka-do-wroclawia-dla-mieszkancow/",
   "published": "2026-11-19",
   "fetched_at": "2026-11-19T13:06:50+00:00",
-  "event_date": "2026-12-19 06:30:00"
+  "event_date": "2026-12-19 06:00:00"
  },
  {
   "id": "8d8612c0a4a8bc37",
@@ -1063,7 +1075,7 @@
   "source": "osir-wydarzenia",
   "source_name": "OSiR Grodzisk Mazowiecki",
   "category": "sport",
-  "title": "LOTTO SUPERLIGA: Orlen Bogoria Grodzisk Mazowiecki...",
+  "title": "Kliknij aby przejść do LOTTO SUPERLIGA: Orlen Bogoria Grodzisk Mazowiecki VS. Energa Manekin Toruń.",
   "lead": "",
   "url": "https://grodzisksport.pl/kalendarz-wydarzen/372-lotto-superliga-orlen-bogoria-grodzisk-mazowiecki-vs-energa-manekin-torun.html",
   "published": "2026-11-15",

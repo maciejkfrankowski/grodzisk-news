@@ -1,5 +1,29 @@
 [
  {
+  "id": "ce9491a68f2e7970",
+  "source": "ck-wydarzenia",
+  "source_name": "Centrum Kultury",
+  "category": "kultura",
+  "title": "POKAZ I WARSZTATY TAŃCA IRLANDZKIEGO",
+  "lead": "Centrum Kultury · Zapraszamy całe rodziny na wyjątkowe spotkanie z kulturą irlandzką, pełne muzyki, tańca, rytmu i pozytywnej energii! Podczas wydarzenia będziecie mogli zobaczyć pokaz tańca…",
+  "url": "https://www.centrumkultury.eu/wydarzenie/pokaz-i-warsztaty-tanca-irlandzkiego/",
+  "published": "2026-12-01",
+  "fetched_at": "2026-12-01T22:39:11+00:00",
+  "event_date": "2026-12-13 15:00:00"
+ },
+ {
+  "id": "0630a2dfc12332bd",
+  "source": "ck-wydarzenia",
+  "source_name": "Centrum Kultury",
+  "category": "kultura",
+  "title": "Grudniowy reset: Jak nauczyć się odpoczywać, gdy wszyscy wpadli w przedświąteczną gorączkę",
+  "lead": "W środę 16 grudnia zapraszamy na kolejne warsztaty psychologiczne. Zamiast odpoczywać w święta, czujesz presję i przebodźcowanie? Zmień tryb zadaniowy na regenerację ciała i…",
+  "url": "https://www.centrumkultury.eu/wydarzenie/grudniowy-reset-jak-nauczyc-sie-odpoczywac-gdy-wszyscy-wpadli-w-przedswiateczna-goraczke/",
+  "published": "2026-12-01",
+  "fetched_at": "2026-12-01T22:39:11+00:00",
+  "event_date": "2026-12-16 18:00:00"
+ },
+ {
   "id": "bf0d6ed112dbe5f8",
   "source": "ck-wydarzenia",
   "source_name": "Centrum Kultury",

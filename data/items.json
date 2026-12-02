@@ -1,5 +1,82 @@
 [
  {
+  "id": "e9b18ffb69b6e769",
+  "source": "ck-wydarzenia",
+  "source_name": "Centrum Kultury",
+  "category": "kultura",
+  "title": "Jumanji: Wielka ucieczka (dubbing)",
+  "lead": "Centrum Kultury · Na naszym ekranie w dniach 8-21.01 W te Święta Dwayne Johnson, Kevin Hart, Jack Black i Karen Gillan ponownie łączą siły w JUMANJI: WIELKA UCIECZKA – finałowej odsłonie…",
+  "url": "https://www.centrumkultury.eu/wydarzenie/jumanji-wielka-ucieczka-dubbing/",
+  "published": "2026-12-02",
+  "fetched_at": "2026-12-02T13:48:42+00:00",
+  "event_date": "2027-01-08 00:00:00"
+ },
+ {
+  "id": "cb3b71a18158542d",
+  "source": "ck-wydarzenia",
+  "source_name": "Centrum Kultury",
+  "category": "kultura",
+  "title": "Werwulf / PREMIERA OGÓLNOPOLSKA",
+  "lead": "Centrum Kultury · Na naszym ekranie w dniach 8-21.01 Twórca kultowych horrorów Czarownica: Bajka ludowa z Nowej Anglii, Lighthouse, Wiking i Nosferatu powraca z najbardziej mrocznym filmem w swojej…",
+  "url": "https://www.centrumkultury.eu/wydarzenie/werwulf-premiera-ogolnopolska/",
+  "published": "2026-12-02",
+  "fetched_at": "2026-12-02T13:48:42+00:00",
+  "event_date": "2027-01-08 00:00:00"
+ },
+ {
+  "id": "c01e650c4a10ab5f",
+  "source": "ck-wydarzenia",
+  "source_name": "Centrum Kultury",
+  "category": "kultura",
+  "title": "Bal Karnawałowy dla dzieci",
+  "lead": "Zapraszamy dzieci od lat 3 na Bal Karnawałowy w Mediatece. Bal odbędzie się w sobotę 9 stycznia 2027 w godz. 12.00-14.00 Bal prowadzi Łukasz Kosiński ze Szkoły Tańca Flash. Bilety…",
+  "url": "https://www.centrumkultury.eu/wydarzenie/bal-karnawalowy-dla-dzieci-13/",
+  "published": "2026-12-02",
+  "fetched_at": "2026-12-02T13:48:42+00:00",
+  "event_date": "2027-01-09 12:00:00"
+ },
+ {
+  "id": "eed78d7c47ee9f51",
+  "source": "ck-wydarzenia",
+  "source_name": "Centrum Kultury",
+  "category": "kultura",
+  "title": "„Ślady na śniegu” – Niedzielny Teatrzyk",
+  "lead": "Centrum Kultury · Zapraszamy 10 stycznia 2027 o g. 12.30 na pierwszy w Nowym Roku Niedzielny Teatrzyk. Gościć będziemy teatr Bajaderka z przedstawieniem „Ślady na śniegu” Zapraszamy wszystkich do…",
+  "url": "https://www.centrumkultury.eu/wydarzenie/slady-na-sniegu-niedzielny-teatrzyk/",
+  "published": "2026-12-02",
+  "fetched_at": "2026-12-02T13:48:42+00:00",
+  "event_date": "2027-01-10 12:30:00"
+ },
+ {
+  "id": "71bf6fc7b1d131a5",
+  "source": "ck-wydarzenia",
+  "source_name": "Centrum Kultury",
+  "category": "kultura",
+  "title": "„Ścieżki życia” – Kino dla Seniora",
+  "lead": "Centrum Kultury · Serdecznie zapraszamy 20 stycznia 2027r o godz.13.30 na Kino dla Seniora i wzruszający film „Ścieżki życia” Raynor (Gillian Anderson) i Moth (Jason Isaacs), małżeństwo z…",
+  "url": "https://www.centrumkultury.eu/wydarzenie/sciezki-zycia-kino-dla-seniora/",
+  "published": "2026-12-02",
+  "fetched_at": "2026-12-02T13:48:42+00:00",
+  "event_date": "2027-01-20 13:30:00"
+ },
+ {
+  "id": "52f2e1a846027b90",
+  "source": "gmina",
+  "source_name": "Urząd Miejski w Grodzisku Mazowieckim",
+  "category": "miasto",
+  "title": "Grodziska Świąteczna Paczka dla Seniora 2026",
+  "lead": "RUSZAMY Z GRODZISKĄ ŚWIĄTECZNĄ PACZKĄ DLA SENIORA 2026! Fundacja Blisko po raz kolejny organizuje Grodziską Świąteczną Paczkę dla Seniora! Chcemy dotrzeć do samotnych i potrzebujących mieszkańców Grodziska…",
+  "url": "https://grodzisk.pl/2026/12/02/grodziska-swiateczna-paczka-dla-seniora-2026/",
+  "published": "2026-12-02",
+  "fetched_at": "2026-12-02T13:48:33+00:00",
+  "event_date": "",
+  "image": "https://grodzisk.pl/wp-content/uploads/2026/12/Grodziska-Swiateczna-Paczka-768x456.png",
+  "article": {
+   "state": "published",
+   "file": "2026-12-02-grodziska-swiateczna-paczka-dla-seniora-2026-trwa-zbiorka-i-52f2e1.md"
+  }
+ },
+ {
   "id": "fff361e465783296",
   "source": "policja",
   "source_name": "Policja – KPP w Grodzisku Mazowieckim",
@@ -98,7 +175,7 @@
   "source": "powiat",
   "source_name": "Powiat Grodziski",
   "category": "powiat",
-  "title": "Szkolenie medycyny pola walki",
+  "title": "Szkolenie medycyny Pola Walki",
   "lead": "",
   "url": "https://www.powiat-grodziski.pl/aktualnosci/736/",
   "published": "2026-11-30",

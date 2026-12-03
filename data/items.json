@@ -1,5 +1,17 @@
 [
  {
+  "id": "3eb9b0304a180369",
+  "source": "ck-wydarzenia",
+  "source_name": "Centrum Kultury",
+  "category": "kultura",
+  "title": "Warsztaty robienia świątecznych wianków",
+  "lead": "W niedziele 13 grudnia o godzinie 14:00 zapraszamy do Poczekalni na warsztaty robienia świątecznych wianków. Podczas spotkania każdy uczestnik wykona swój świąteczny wianek. Na…",
+  "url": "https://www.centrumkultury.eu/wydarzenie/warsztaty-robienia-swiatecznych-wiankow-2/",
+  "published": "2026-12-03",
+  "fetched_at": "2026-12-03T03:50:02+00:00",
+  "event_date": "2026-12-13 14:00:00"
+ },
+ {
   "id": "e9b18ffb69b6e769",
   "source": "ck-wydarzenia",
   "source_name": "Centrum Kultury",
@@ -91,6 +103,23 @@
   "article": {
    "state": "published",
    "file": "2026-12-02-grodziscy-kryminalni-zatrzymali-30-latka-podejrzanego-o-wlam-fff361.md"
+  }
+ },
+ {
+  "id": "1065ddd3fcd65362",
+  "source": "policja",
+  "source_name": "Policja – KPP w Grodzisku Mazowieckim",
+  "category": "bezpieczenstwo",
+  "title": "Uroczyste wprowadzenie Zastępcy Komendanta Powiatowego Policji w Grodzisku Mazowieckim",
+  "lead": "1 grudnia 2026 roku w Komendzie Powiatowej Policji w Grodzisku Mazowieckim odbyła się uroczystość powołania podinspektora Roberta Knap na stanowisko Zastępcy Komendanta Powiatowego Policji w Grodzisku Mazowieckim. W…",
+  "url": "https://grodzisk.policja.gov.pl/pgm/aktualnosci/154765,Uroczyste-wprowadzenie-Zastepcy-Komendanta-Powiatowego-Policji-w-Grodzisku-Mazow.html",
+  "published": "2026-12-01",
+  "fetched_at": "2026-12-03T03:50:09+00:00",
+  "event_date": "",
+  "image": "https://grodzisk.policja.gov.pl/dokumenty/zalaczniki/170/oryginal/170-312546.jpg",
+  "article": {
+   "state": "published",
+   "file": "2026-12-01-robert-knap-zastepca-komendanta-powiatowego-policji-w-grodzi-1065dd.md"
   }
  },
  {

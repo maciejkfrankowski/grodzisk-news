@@ -1,5 +1,138 @@
 [
  {
+  "id": "c0084ae594f0a23c",
+  "source": "odpady",
+  "source_name": "Gospodarka odpadami – Urząd Miejski",
+  "category": "miasto",
+  "title": "Zmiana terminu odbioru odpadów komunalnych od 1 stycznia 2027 r.",
+  "lead": "Od 1 stycznia 2027 r. zmieniamy rejony odbioru odpadów komunalnych. Dla wielu mieszkańców zmieni się również dzień odbioru odpadów. Prosimy o uważne zapoznanie się z treścią nowego harmonogramu odbioru odpadów…",
+  "url": "https://gospodarkaodpadami.grodzisk.pl/2026/12/04/zmiana-terminu-odbioru-odpadow-komunalnych-od-1-stycznia-2027-r/",
+  "published": "2026-12-04",
+  "fetched_at": "2026-12-04T19:41:34+00:00",
+  "event_date": "",
+  "image": "",
+  "photo_ai": {
+   "topic": "waste",
+   "picks": [
+    "waste-1",
+    "waste-2",
+    "waste-6"
+   ]
+  },
+  "article": {
+   "state": "skipped",
+   "note": "krótki komunikat (338 znaków)"
+  }
+ },
+ {
+  "id": "7d00c5604b7c06a4",
+  "source": "policja",
+  "source_name": "Policja – KPP w Grodzisku Mazowieckim",
+  "category": "bezpieczenstwo",
+  "title": "Zajęcia z policjantami dla bezpieczeństwa przedszkolaków",
+  "lead": "Wśród ostatnich działań profilaktycznych prowadzonych przez grodziskich policjantów były spotkania z przedszkolakami w Książenicach i Międzyborowie. Dzieci z obu placówek poznały wiele zasad bezpieczeństwa i ich…",
+  "url": "https://grodzisk.policja.gov.pl/pgm/aktualnosci/154810,Zajecia-z-policjantami-dla-bezpieczenstwa-przedszkolakow.html",
+  "published": "2026-12-04",
+  "fetched_at": "2026-12-04T19:41:32+00:00",
+  "event_date": "",
+  "image": "https://grodzisk.policja.gov.pl/dokumenty/zalaczniki/170/oryginal/170-312618.jpg",
+  "article": {
+   "state": "published",
+   "file": "2026-12-04-policjanci-uczyli-przedszkolakow-zasad-bezpieczenstwa-w-ruch-7d00c5.md"
+  }
+ },
+ {
+  "id": "92956257724a79d6",
+  "source": "ck-wydarzenia",
+  "source_name": "Centrum Kultury",
+  "category": "kultura",
+  "title": "Krótka historia o miłości / PREMIERA OGÓLNOPOLSKA – KINO WOLNOŚĆ",
+  "lead": "Kino Wolność · Na naszym ekranie w dniach 8-10.01 oraz 15-17.01 Przypadkowe spotkanie w barze dwójki nieznajomych staje się początkiem intensywnego, utrzymywanego w tajemnicy romansu, który…",
+  "url": "https://www.centrumkultury.eu/wydarzenie/krotka-historia-o-milosci-premiera-ogolnopolska-kino-wolnosc/",
+  "published": "2026-12-04",
+  "fetched_at": "2026-12-04T19:41:27+00:00",
+  "event_date": "2027-01-08 00:00:00"
+ },
+ {
+  "id": "a3f2ebe03a1a3041",
+  "source": "ck-wydarzenia",
+  "source_name": "Centrum Kultury",
+  "category": "kultura",
+  "title": "Córki góry – KINO WOLNOŚĆ",
+  "lead": "Kino Wolność · Na naszym ekranie w dniach 8-10.01 oraz 15-17.01 W rytmie wyznaczanym przez naturę podtrzymują kruchą ciągłość tradycji i pamięci. Wypasają zwierzęta, zbierają zioła i żyją w…",
+  "url": "https://www.centrumkultury.eu/wydarzenie/corki-gory-kino-wolnosc/",
+  "published": "2026-12-04",
+  "fetched_at": "2026-12-04T19:41:27+00:00",
+  "event_date": "2027-01-08 00:00:00"
+ },
+ {
+  "id": "95db43c934db3d28",
+  "source": "ck-wydarzenia",
+  "source_name": "Centrum Kultury",
+  "category": "kultura",
+  "title": "Krótka historia o miłości / PREMIERA OGÓLNOPOLSKA – KINO WOLNOŚĆ",
+  "lead": "Kino Wolność · Na naszym ekranie w dniach 8-10.01 oraz 15-17.01 Przypadkowe spotkanie w barze dwójki nieznajomych staje się początkiem intensywnego, utrzymywanego w tajemnicy romansu, który…",
+  "url": "https://www.centrumkultury.eu/wydarzenie/krotka-historia-o-milosci-premiera-ogolnopolska-kino-wolnosc-2/",
+  "published": "2026-12-04",
+  "fetched_at": "2026-12-04T19:41:27+00:00",
+  "event_date": "2027-01-15 00:00:00"
+ },
+ {
+  "id": "97d76fc419f11c79",
+  "source": "ck-wydarzenia",
+  "source_name": "Centrum Kultury",
+  "category": "kultura",
+  "title": "Córki góry – KINO WOLNOŚĆ",
+  "lead": "Centrum Kultury · Na naszym ekranie w dniach 8-10.01 oraz 15-17.01 W rytmie wyznaczanym przez naturę podtrzymują kruchą ciągłość tradycji i pamięci. Wypasają zwierzęta, zbierają zioła i żyją w…",
+  "url": "https://www.centrumkultury.eu/wydarzenie/corki-gory-kino-wolnosc-2/",
+  "published": "2026-12-04",
+  "fetched_at": "2026-12-04T19:41:27+00:00",
+  "event_date": "2027-01-15 00:00:00"
+ },
+ {
+  "id": "55692da5852c8278",
+  "source": "gpa",
+  "source_name": "Grodziskie Przewozy Autobusowe",
+  "category": "transport",
+  "title": "Przebudowa drogi powiatowej w Natolinie w dniach 5-8 grudnia 2026 r.",
+  "lead": "Szanowni Państwo, w dniach 5-8 grudnia 2026 r. wprowadza się tymczasowe rozkłady jazdy linii 13, 24 i 27 Dział: GPA - Związek Powiatowo-Gminny",
+  "url": "https://gpagrodzisk.pl/aktualnosci/102/",
+  "published": "2026-12-04",
+  "fetched_at": "2026-12-04T19:41:20+00:00",
+  "event_date": "",
+  "image": "",
+  "photo_ai": {
+   "topic": "road",
+   "picks": [
+    "road-4",
+    "road-1",
+    "road-2"
+   ]
+  },
+  "article": {
+   "state": "published",
+   "file": "2026-12-04-zmienione-rozklady-jazdy-linii-13-24-i-27-w-natolinie-w-dnia-55692d.md"
+  }
+ },
+ {
+  "id": "2494b91a13347a73",
+  "source": "gmina",
+  "source_name": "Urząd Miejski w Grodzisku Mazowieckim",
+  "category": "miasto",
+  "title": "Utrudnienia w obsłudze spraw dot. dowodów osobistych",
+  "lead": "Szanowni Państwo, informujemy, że z przyczyn technicznych (awaria oprogramowania do pobierania odcisków palców) w poniedziałek 7 grudnia nie będzie możliwości złożenia wniosku o dowód osobisty ani odbioru gotowego…",
+  "url": "https://grodzisk.pl/2026/12/04/utrudnienia-w-obsludze-spraw-dot-dowodow-osobistych/",
+  "published": "2026-12-04",
+  "fetched_at": "2026-12-04T19:41:18+00:00",
+  "event_date": "",
+  "image": "https://grodzisk.pl/wp-content/uploads/2026/12/Utrudnienia-w-obsludze-spraw-dot.-dowodow-osobistych-768x456.jpeg",
+  "article": {
+   "state": "draft",
+   "file": "2026-12-04-utrudnienia-w-sprawach-dowodow-osobistych-w-poniedzialek-7-g-2494b9.md",
+   "note": "nazwy spoza komunikatu: Urzędzie"
+  }
+ },
+ {
   "id": "9387c4d4ecfe2e64",
   "source": "ck-wydarzenia",
   "source_name": "Centrum Kultury",
@@ -73,6 +206,23 @@
   "published": "2026-12-03",
   "fetched_at": "2026-12-03T03:50:02+00:00",
   "event_date": "2026-12-13 14:00:00"
+ },
+ {
+  "id": "a452580424ea70f2",
+  "source": "gmina",
+  "source_name": "Urząd Miejski w Grodzisku Mazowieckim",
+  "category": "miasto",
+  "title": "Utrudnienia od 5.12 w Chrzanowie Dużym i Natolinie",
+  "lead": "W związku z realizacją robót drogowych w m. Chrzanów Duży i Natolin, uprzejmie informujemy, że w dniach 05-06.12.2026 r., wystąpią lokalne utrudnienia w ruchu pojazdów w związku z frezowaniem nawierzchni, natomiast w…",
+  "url": "https://grodzisk.pl/2026/12/02/utrudnienia-od-5-12-w-chrzanowie-duzym-i-natolinie/",
+  "published": "2026-12-02",
+  "fetched_at": "2026-12-04T19:41:18+00:00",
+  "event_date": "",
+  "image": "https://grodzisk.pl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-15.38.51-618x456.jpeg",
+  "article": {
+   "state": "published",
+   "file": "2026-12-02-utrudnienia-w-ruchu-w-chrzanowie-duzym-i-natolinie-od-5-do-8-a45258.md"
+  }
  },
  {
   "id": "e9b18ffb69b6e769",
@@ -794,7 +944,7 @@
   "source": "osir-wydarzenia",
   "source_name": "OSiR Grodzisk Mazowiecki",
   "category": "sport",
-  "title": "Grodziskie Mikołajki",
+  "title": "Grodziskie Mikołajki i Jarmark Świąteczny",
   "lead": "",
   "url": "https://grodzisksport.pl/kalendarz-wydarzen/379-grodziskie-mikolajki.html",
   "published": "2026-11-20",

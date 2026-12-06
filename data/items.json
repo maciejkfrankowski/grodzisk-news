@@ -1,5 +1,17 @@
 [
  {
+  "id": "afe8a7d9b67e019e",
+  "source": "ck-wydarzenia",
+  "source_name": "Centrum Kultury",
+  "category": "kultura",
+  "title": "Daleko od brzegu / PREMIERA OGÓLNOPOLSKA – KINO WOLNOŚĆ",
+  "lead": "Kino Wolność · Na naszym ekranie w dniach 22-24.01 oraz 29-31.01 Kiedy pewnego dnia Amanda (Juliette Binoche) wraz ze swoją nastoletnią córką Sarą odwiedzają cierpiącą na zaawansowaną demencję…",
+  "url": "https://www.centrumkultury.eu/wydarzenie/daleko-od-brzegu-premiera-ogolnopolska-kino-wolnosc/",
+  "published": "2026-12-06",
+  "fetched_at": "2026-12-06T13:29:56+00:00",
+  "event_date": "2027-01-22 00:00:00"
+ },
+ {
   "id": "c0084ae594f0a23c",
   "source": "odpady",
   "source_name": "Gospodarka odpadami – Urząd Miejski",
@@ -1114,7 +1126,7 @@
   "source": "osir-wydarzenia",
   "source_name": "OSiR Grodzisk Mazowiecki",
   "category": "sport",
-  "title": "Sylwester w stylu PRL „Gdzie się podziały...",
+  "title": "Kliknij aby przejść do Sylwester w stylu PRL „Gdzie się podziały tamte prywatki”?.",
   "lead": "",
   "url": "https://grodzisksport.pl/kalendarz-wydarzen/sylwester-w-stylu-prl-gdzie-sie-podzialy-tamte-prywatki.html",
   "published": "2026-11-19",

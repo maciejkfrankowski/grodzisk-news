@@ -1,5 +1,35 @@
 [
  {
+  "id": "496c3d5705940d1a",
+  "source": "osir-wydarzenia",
+  "source_name": "OSiR Grodzisk Mazowiecki",
+  "category": "sport",
+  "title": "Koncert Varius Manx & Kasia Stankiewicz",
+  "lead": "",
+  "url": "https://grodzisksport.pl/kalendarz-wydarzen/310-koncert-varius-manx-kasia-stankiewicz.html",
+  "published": "2026-12-07",
+  "fetched_at": "2026-12-07T15:21:25+00:00",
+  "event_date": "2027-02-14 17:00:00"
+ },
+ {
+  "id": "e181538781b8b377",
+  "source": "policja",
+  "source_name": "Policja – KPP w Grodzisku Mazowieckim",
+  "category": "bezpieczenstwo",
+  "title": "Akcja Mikołajkowa z grodziskimi policjantami i pracownicami OPS",
+  "lead": "W piątkowy poranek na grodziskich drogach kierowcy mogli natknąć się na niecodzienną kontrolę. Policjanci drogówki i prewencji oraz dwie przedstawicielki grodziskiego OPS wspólnie przygotowali mikołajkową akcję „Trzeźwy…",
+  "url": "https://grodzisk.policja.gov.pl/pgm/aktualnosci/154859,Akcja-Mikolajkowa-z-grodziskimi-policjantami-i-pracownicami-OPS.html",
+  "published": "2026-12-07",
+  "fetched_at": "2026-12-07T15:21:23+00:00",
+  "event_date": "",
+  "image": "https://grodzisk.policja.gov.pl/dokumenty/zalaczniki/170/oryginal/170-312685.jpg",
+  "article": {
+   "state": "draft",
+   "file": "2026-12-07-policjanci-i-pracownice-ops-w-akcji-trzezwy-poranek-na-grodz-e18153.md",
+   "note": "nazwy spoza komunikatu: Ośrodka, Społecznej"
+  }
+ },
+ {
   "id": "7ff9c01406cb66f1",
   "source": "ck-wydarzenia",
   "source_name": "Centrum Kultury",
@@ -144,7 +174,7 @@
   "source_name": "Urząd Miejski w Grodzisku Mazowieckim",
   "category": "miasto",
   "title": "Utrudnienia w obsłudze spraw dot. dowodów osobistych",
-  "lead": "Szanowni Państwo, informujemy, że z przyczyn technicznych (awaria oprogramowania do pobierania odcisków palców) w poniedziałek 7 grudnia nie będzie możliwości złożenia wniosku o dowód osobisty ani odbioru gotowego…",
+  "lead": "Szanowni Państwo, informujemy, że z przyczyn technicznych (awaria oprogramowania do pobierania odcisków palców) w poniedziałek 7 grudnia br. (do odwołania) nie będzie możliwości złożenia wniosku o dowód osobisty ani…",
   "url": "https://grodzisk.pl/2026/12/04/utrudnienia-w-obsludze-spraw-dot-dowodow-osobistych/",
   "published": "2026-12-04",
   "fetched_at": "2026-12-04T19:41:18+00:00",
@@ -909,7 +939,7 @@
   "source_name": "Centrum Kultury",
   "category": "kultura",
   "title": "Spotkanie Grodziskiego Klubu Podróżnika: Peru w imperium Inków",
-  "lead": "W piątek 11 grudnia zapraszamy na kolejne spotkanie Grodziskiego Klubu Podróżnika! Tym razem wybierzemy się w niezwykłą podróż do Peru! Agnieszka Wasztyl już raz gościła w…",
+  "lead": "UWAGA! Drodzy Państwo z przyczyn osobistych naszej prelegentki zaplanowane na 11 grudnia spotkanie podróżnicze zostanie przeniesione na inny termin. O nowym terminie poinformujemy…",
   "url": "https://www.centrumkultury.eu/wydarzenie/spotkanie-grodziskiego-klubu-podroznika-peru-w-imperium-inkow/",
   "published": "2026-11-23",
   "fetched_at": "2026-11-23T19:47:19+00:00",

@@ -1,5 +1,34 @@
 [
  {
+  "id": "a4b76216a80263b2",
+  "source": "osir-wydarzenia",
+  "source_name": "OSiR Grodzisk Mazowiecki",
+  "category": "sport",
+  "title": "Kliknij aby przejść do LOTTO SUPERLIGA: Orlen Bogoria Grodzisk Mazowiecki VS. TREFL Zamość.",
+  "lead": "",
+  "url": "https://grodzisksport.pl/kalendarz-wydarzen/380-lotto-superliga-orlen-bogoria-grodzisk-mazowiecki-vs-trefl-zamosc.html",
+  "published": "2026-12-08",
+  "fetched_at": "2026-12-08T15:30:23+00:00",
+  "event_date": "2026-12-10 18:00:00"
+ },
+ {
+  "id": "4fbd3882943aecc8",
+  "source": "gmina",
+  "source_name": "Urząd Miejski w Grodzisku Mazowieckim",
+  "category": "miasto",
+  "title": "Godziny pracy Urzędu Miejskiego – 15.12.26 r.",
+  "lead": "Szanowni Państwo, uprzejmie informujemy, że we wtorek, 15 grudnia 2026 roku, Urząd Miejski w Grodzisku Mazowieckim będzie czynny dla interesantów w godzinach 8:00 – 13:30.Kasa Urzędu będzie czynna do godziny 13:00.",
+  "url": "https://grodzisk.pl/2026/12/08/godziny-pracy-urzedu-miejskiego-15-12-26-r/",
+  "published": "2026-12-08",
+  "fetched_at": "2026-12-08T15:30:09+00:00",
+  "event_date": "",
+  "image": "https://grodzisk.pl/wp-content/uploads/2026/12/Zmiana-godzin-dzialania-Urzedu-Miejskiego-768x456.png",
+  "article": {
+   "state": "skipped",
+   "note": "krótki komunikat (215 znaków)"
+  }
+ },
+ {
   "id": "6acdf59e8d86d45b",
   "source": "gmina",
   "source_name": "Urząd Miejski w Grodzisku Mazowieckim",

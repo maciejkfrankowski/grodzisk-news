@@ -1,5 +1,22 @@
 [
  {
+  "id": "6acdf59e8d86d45b",
+  "source": "gmina",
+  "source_name": "Urząd Miejski w Grodzisku Mazowieckim",
+  "category": "miasto",
+  "title": "Przywrócenie obsługi dowodów osobistych",
+  "lead": "Szanowni Państwo, informujemy, że awaria systemu została usunięta. Przywrócono możliwość składania wniosków o dowód osobisty oraz odbioru gotowych dokumentów. Za powstałe niedogodności szerdecznie przepraszamy.",
+  "url": "https://grodzisk.pl/2026/12/07/przywrocenie-obslugi-dowodow-osobistych/",
+  "published": "2026-12-07",
+  "fetched_at": "2026-12-08T00:27:11+00:00",
+  "event_date": "",
+  "image": "https://grodzisk.pl/wp-content/uploads/2026/12/Przywrocenie-obslugi-dowodow-osobistych-768x456.jpg",
+  "article": {
+   "state": "skipped",
+   "note": "krótki komunikat (210 znaków)"
+  }
+ },
+ {
   "id": "496c3d5705940d1a",
   "source": "osir-wydarzenia",
   "source_name": "OSiR Grodzisk Mazowiecki",

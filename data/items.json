@@ -1,5 +1,17 @@
 [
  {
+  "id": "f566720224b6b0f1",
+  "source": "ck-wydarzenia",
+  "source_name": "Centrum Kultury",
+  "category": "kultura",
+  "title": "Dziki dziki wschód",
+  "lead": "Centrum Kultury · Na naszym ekranie w dniach 22-28.01 Sroga zima 1943 roku. Do sennego miasteczka na wschodzie Polski przybywa Wolff, tajemniczy urzędnik z Berlina. Pilnie strzeże powodów swojej…",
+  "url": "https://www.centrumkultury.eu/wydarzenie/dziki-dziki-wschod/",
+  "published": "2026-12-09",
+  "fetched_at": "2026-12-09T01:48:33+00:00",
+  "event_date": "2027-01-22 00:00:00"
+ },
+ {
   "id": "a4b76216a80263b2",
   "source": "osir-wydarzenia",
   "source_name": "OSiR Grodzisk Mazowiecki",

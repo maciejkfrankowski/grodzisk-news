@@ -1,5 +1,51 @@
 [
  {
+  "id": "788c731526c201d8",
+  "source": "osir",
+  "source_name": "OSiR Grodzisk Mazowiecki",
+  "category": "sport",
+  "title": "\"Sylwester w stylu PRL\" - wydarzenie odwołane",
+  "lead": "Informujemy, że z powodu niewystarczającej liczby zainteresowanych osób wydarzenie \"Sylwester w stylu PRL\", zaplanowane na 31 grudnia 2026 r. w Hali Widowiskowo-Sportowej CAiIS, zostaje odwołane. Osoby, które zakupiły…",
+  "url": "https://grodzisksport.pl/aktualnosci/sylwester-w-stylu-prl-wydarzenie-odwolane.html",
+  "published": "2026-12-09",
+  "fetched_at": "2026-12-09T17:55:31+00:00",
+  "event_date": "",
+  "image": "https://grodzisksport.pl/files/news/381-akt-foto.webp",
+  "article": {
+   "state": "published",
+   "file": "2026-12-09-sylwester-w-stylu-prl-w-hali-caiis-odwolany-z-powodu-malego-788c73.md"
+  }
+ },
+ {
+  "id": "3342518064e50f97",
+  "source": "ck-wydarzenia",
+  "source_name": "Centrum Kultury",
+  "category": "kultura",
+  "title": "Angry Birds 3 Film / PREMIERA OGÓLNOPOLSKA",
+  "lead": "Centrum Kultury · Na naszym ekranie w dniach 8-28.01 Angry Birds powracają do kin w trzeciej pełnometrażowej przygodzie. Akcja rozgrywa się kilka lat po wydarzeniach z poprzedniej części. Czerwony…",
+  "url": "https://www.centrumkultury.eu/wydarzenie/angry-birds-3-film-premiera-ogolnopolska/",
+  "published": "2026-12-09",
+  "fetched_at": "2026-12-09T17:55:29+00:00",
+  "event_date": "2027-01-08 00:00:00"
+ },
+ {
+  "id": "b9fc5544e1cf1fb4",
+  "source": "gmina",
+  "source_name": "Urząd Miejski w Grodzisku Mazowieckim",
+  "category": "miasto",
+  "title": "Gala Rady Seniorów – „Senior też może jeść zdrowo!”",
+  "lead": "W grodziskiej Mediatece odbyła się uroczysta Gala Rady Seniorów, będąca podsumowaniem trzech edycji warsztatów kulinarnych realizowanych we wrześniu, październiku i listopadzie. Celem spotkań było promowanie zdrowego…",
+  "url": "https://grodzisk.pl/2026/12/09/gala-rady-seniorow-senior-tez-moze-jesc-zdrowo/",
+  "published": "2026-12-09",
+  "fetched_at": "2026-12-09T17:55:22+00:00",
+  "event_date": "",
+  "image": "https://grodzisk.pl/wp-content/uploads/cache/2026/12/Gala-Rady-Seniorow/2012649161.jpg",
+  "article": {
+   "state": "published",
+   "file": "2026-12-09-gala-rady-seniorow-podsumowala-warsztaty-kulinarne-dla-senio-b9fc55.md"
+  }
+ },
+ {
   "id": "f566720224b6b0f1",
   "source": "ck-wydarzenia",
   "source_name": "Centrum Kultury",
@@ -578,7 +624,7 @@
   "source_name": "Gospodarka odpadami – Urząd Miejski",
   "category": "miasto",
   "title": "UWAGA!",
-  "lead": "Zmiana godzin pracy Punktu Selektywnej Zbiórki Odpadów Komunalnych przy ul. Ekologicznej 1 w Chrzanowie Dużym:",
+  "lead": "Zmiana godzin pracy Punktu Selektywnej Zbiórki Odpadów Komunalnych przy ul. Ekologicznej 1 w Chrzanowie Dużym: 31.12.2026 r. – czynny w godzinach od 7:00 do 15:00, 02.01.2027 r. – nieczynny.",
   "url": "https://gospodarkaodpadami.grodzisk.pl/2026/11/27/uwaga/",
   "published": "2026-11-27",
   "fetched_at": "2026-11-27T13:51:56+00:00",

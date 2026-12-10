@@ -1,5 +1,34 @@
 [
  {
+  "id": "71b30e99ae52cce8",
+  "source": "policja",
+  "source_name": "Policja – KPP w Grodzisku Mazowieckim",
+  "category": "bezpieczenstwo",
+  "title": "Policyjna czujność nie zawiodła",
+  "lead": "Spostrzegawczość i czujność policjantów grodziskiego Wydziału Patrolowo-Interwencyjnego zaowocowały zatrzymaniem 39-latka z narkotykami. Mężczyzna miał przy sobie opakowanie wypełnione marihuaną. Za posiadanie środków…",
+  "url": "https://grodzisk.policja.gov.pl/pgm/aktualnosci/154931,Policyjna-czujnosc-nie-zawiodla.html",
+  "published": "2026-12-10",
+  "fetched_at": "2026-12-10T19:42:49+00:00",
+  "event_date": "",
+  "image": "https://grodzisk.policja.gov.pl/dokumenty/zalaczniki/170/oryginal/170-312819.jpg",
+  "article": {
+   "state": "published",
+   "file": "2026-12-10-milanowek-39-latek-z-marihuana-zatrzymany-przez-policjantow-71b30e.md"
+  }
+ },
+ {
+  "id": "68ba575076dc90ba",
+  "source": "ck-wydarzenia",
+  "source_name": "Centrum Kultury",
+  "category": "kultura",
+  "title": "Droga Ikony- wernisaż wystawy ikon Renaty Komorowskiej",
+  "lead": "W piątek 18 grudnia zapraszamy na wernisaż wystawy ikon Renaty Komorowskiej. „Droga Ikony” to wystawa będąca zaproszeniem do świata, w którym sztuka spotyka się z duchowością, a…",
+  "url": "https://www.centrumkultury.eu/wydarzenie/droga-ikony-wernisaz-wystawy-ikon-renaty-komorowskiej/",
+  "published": "2026-12-10",
+  "fetched_at": "2026-12-10T19:42:43+00:00",
+  "event_date": "2026-12-18 18:00:00"
+ },
+ {
   "id": "788c731526c201d8",
   "source": "osir",
   "source_name": "OSiR Grodzisk Mazowiecki",
@@ -56,6 +85,41 @@
   "published": "2026-12-09",
   "fetched_at": "2026-12-09T01:48:33+00:00",
   "event_date": "2027-01-22 00:00:00"
+ },
+ {
+  "id": "c79f10fa973401b0",
+  "source": "gmina",
+  "source_name": "Urząd Miejski w Grodzisku Mazowieckim",
+  "category": "miasto",
+  "title": "Plan XXXVII Sesji Rady Miejskiej",
+  "lead": "Na podstawie art. 20 ust. 3 ustawy z dnia 8 marca 1990 roku o samorządzie gminnym (t.j. Dz. U. z 2026r. poz. 662 z późn. zm.) zwołuję XXXVII sesję Rady Miejskiej w Grodzisku Mazowieckim w dniu 10 grudnia 2026 roku…",
+  "url": "https://grodzisk.pl/2026/12/08/plan-xxxvii-sesji-rady-miejskiej/",
+  "published": "2026-12-08",
+  "fetched_at": "2026-12-10T19:42:34+00:00",
+  "event_date": "",
+  "image": "https://grodzisk.pl/wp-content/uploads/2026/12/XXXVII-Sesji-Rady-Miejskiej-768x456.png",
+  "article": {
+   "state": "draft",
+   "file": "2026-12-08-xxxvii-sesja-rady-miejskiej-odbedzie-sie-10-grudnia-w-willi-c79f10.md",
+   "note": "nazwy spoza komunikatu: Biuletynie, Informacji, Publicznej"
+  }
+ },
+ {
+  "id": "0bfe264534705ed1",
+  "source": "gmina",
+  "source_name": "Urząd Miejski w Grodzisku Mazowieckim",
+  "category": "miasto",
+  "title": "Lodowisko w Grodzisku Mazowieckim",
+  "lead": "Lodowisko w Grodzisku Mazowieckim oficjalnie otwarte! Zapraszamy serdecznie do korzystania. W piątek, na otwarciu, nie zabrakło świątecznej atmosfery, uśmiechów i dobrej zabawy. Odwiedził nas sam Święty Mikołaj. Teraz…",
+  "url": "https://grodzisk.pl/2026/12/08/lodowisko-w-grodzisku-mazowieckim-2/",
+  "published": "2026-12-08",
+  "fetched_at": "2026-12-10T19:42:34+00:00",
+  "event_date": "",
+  "image": "https://grodzisk.pl/wp-content/uploads/2026/12/Lodowisko-cennik-scaled.png",
+  "article": {
+   "state": "published",
+   "file": "2026-12-08-lodowisko-przy-hali-caiis-w-grodzisku-mazowieckim-oficjalnie-0bfe26.md"
+  }
  },
  {
   "id": "a4b76216a80263b2",

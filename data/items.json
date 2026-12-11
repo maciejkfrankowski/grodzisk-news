@@ -1,5 +1,17 @@
 [
  {
+  "id": "913f86032e59bc62",
+  "source": "ck-wydarzenia",
+  "source_name": "Centrum Kultury",
+  "category": "kultura",
+  "title": "Adam / PREMIERA OGÓLNOPOLSKA",
+  "lead": "Centrum Kultury · Na naszym ekranie w dniach 22.01 – 11.02 Zanim został mistrzem był po prostu Adamem. Mordercze treningi, niewątpliwy talent, determinacja i wola walki to wciąż za mało, by Adam…",
+  "url": "https://www.centrumkultury.eu/wydarzenie/adam-premiera-ogolnopolska/",
+  "published": "2026-12-11",
+  "fetched_at": "2026-12-11T04:19:47+00:00",
+  "event_date": "2027-01-22 00:00:00"
+ },
+ {
   "id": "71b30e99ae52cce8",
   "source": "policja",
   "source_name": "Policja – KPP w Grodzisku Mazowieckim",

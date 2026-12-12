@@ -1,5 +1,47 @@
 [
  {
+  "id": "5981c6eabd3c843a",
+  "source": "ck-wydarzenia",
+  "source_name": "Centrum Kultury",
+  "category": "kultura",
+  "title": "Daleko od brzegu / PREMIERA OGÓLNOPOLSKA – KINO WOLNOŚĆ",
+  "lead": "Kino Wolność · Na naszym ekranie w dniach 22-24.01 oraz 29-31.01 Kiedy pewnego dnia Amanda (Juliette Binoche) wraz ze swoją nastoletnią córką Sarą odwiedzają cierpiącą na zaawansowaną demencję…",
+  "url": "https://www.centrumkultury.eu/wydarzenie/daleko-od-brzegu-premiera-ogolnopolska-kino-wolnosc-2/",
+  "published": "2026-12-12",
+  "fetched_at": "2026-12-12T04:06:59+00:00",
+  "event_date": "2027-01-29 00:00:00"
+ },
+ {
+  "id": "b2f720c36e17ab67",
+  "source": "ck-wydarzenia",
+  "source_name": "Centrum Kultury",
+  "category": "kultura",
+  "title": "Spektakl komediowy „Królowe życia”",
+  "lead": "Centrum Kultury · Zapraszamy w poniedziałek 08 lutego o godz. 17.00 i 20:00 do sali widowiskowej Ośrodka Kultury ul. Spółdzielcza 9 na spektakl komediowy „Królowe życia” Brawurowa komedia pomyłek o…",
+  "url": "https://www.centrumkultury.eu/wydarzenie/spektakl-komediowy-krolowe-zycia/",
+  "published": "2026-12-12",
+  "fetched_at": "2026-12-12T04:06:59+00:00",
+  "event_date": "2027-02-08 17:00:00"
+ },
+ {
+  "id": "c44e8227acd00c9b",
+  "source": "gmina",
+  "source_name": "Urząd Miejski w Grodzisku Mazowieckim",
+  "category": "miasto",
+  "title": "Nabór do Wydziału Inwestycji i Funduszy Zewnętrznych",
+  "lead": "Burmistrz Grodziska Mazowieckiego ogłasza nabór na wolne stanowisko urzędnicze Główny Specjalista (Kobieta/Mężczyzna) w Wydziale Inwestycji i Funduszy Zewnętrznych Referat Obsługi Inwestycyjno-Technicznej dwa etaty…",
+  "url": "https://grodzisk.pl/2026/12/11/20756/",
+  "published": "2026-12-11",
+  "fetched_at": "2026-12-12T04:06:51+00:00",
+  "event_date": "",
+  "image": "https://grodzisk.pl/wp-content/uploads/2026/12/Facebook-Posty1-768x456.png",
+  "article": {
+   "state": "draft",
+   "file": "2026-12-11-nabor-na-dwa-etaty-glownego-specjalisty-w-wydziale-inwestycj-c44e82.md",
+   "note": "nazwy spoza komunikatu: Biuletynie"
+  }
+ },
+ {
   "id": "728488b2b77616f6",
   "source": "policja",
   "source_name": "Policja – KPP w Grodzisku Mazowieckim",

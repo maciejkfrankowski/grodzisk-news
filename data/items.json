@@ -1,5 +1,41 @@
 [
  {
+  "id": "7a120387727d8049",
+  "source": "ck-wydarzenia",
+  "source_name": "Centrum Kultury",
+  "category": "kultura",
+  "title": "Spektakl teatralny „Letni dzień” – Teatr Klasyki Polskiej",
+  "lead": "Centrum Kultury · Zapraszamy w sobotę 20 lutego o godz. 19.00 do sali widowiskowej Ośrodka Kultury ul. Spółdzielcza 9 na spektakl teatralny „Letni dzień” „Letni dzień” to kameralna, pełna ironii…",
+  "url": "https://www.centrumkultury.eu/wydarzenie/spektakl-teatralny-letni-dzien-teatr-klasyki-polskiej/",
+  "published": "2026-12-13",
+  "fetched_at": "2026-12-13T02:46:19+00:00",
+  "event_date": "2027-02-20 19:00:00"
+ },
+ {
+  "id": "5d6428354c39e4b2",
+  "source": "ck-wydarzenia",
+  "source_name": "Centrum Kultury",
+  "category": "kultura",
+  "title": "„Królestwo śniegu – zimowa obietnica” – Niedzielny Teatrzyk",
+  "lead": "Centrum Kultury · Zapraszamy 21 lutego 2027 o g. 12.30 do sali widowiskowej na spotkanie z Teatrem Naj, który zaprezentuje Wam spektakl p.t. „KRÓLESTWO ŚNIEGU – ZIMOWA OBIETNICA” Czy pamiętasz…",
+  "url": "https://www.centrumkultury.eu/wydarzenie/krolestwo-sniegu-zimowa-obietnica-niedzielny-teatrzyk/",
+  "published": "2026-12-13",
+  "fetched_at": "2026-12-13T02:46:19+00:00",
+  "event_date": "2027-02-21 12:30:00"
+ },
+ {
+  "id": "c81606c4196ac404",
+  "source": "ck-wydarzenia",
+  "source_name": "Centrum Kultury",
+  "category": "kultura",
+  "title": "„Legenda o smogu wawelskim” – Niedzielny Teatrzyk",
+  "lead": "Centrum Kultury · Zapraszamy do sali widowiskowej Centrum Kultury 14 marca 2027r o g. 12.30 na spotkanie z Teatrem Kultureska. „Legenda o smogu wawelskim” to interaktywny spektakl, którego akcja…",
+  "url": "https://www.centrumkultury.eu/wydarzenie/legenda-o-smogu-wawelskim-niedzielny-teatrzyk/",
+  "published": "2026-12-13",
+  "fetched_at": "2026-12-13T02:46:19+00:00",
+  "event_date": "2027-03-14 12:30:00"
+ },
+ {
   "id": "5981c6eabd3c843a",
   "source": "ck-wydarzenia",
   "source_name": "Centrum Kultury",

@@ -1,5 +1,22 @@
 [
  {
+  "id": "7d996c18690007f6",
+  "source": "biblioteka",
+  "source_name": "Biblioteka Publiczna Gminy Grodzisk Mazowiecki",
+  "category": "kultura",
+  "title": "Grudniowy Dyskusyjny Klub Książki w Kadach!",
+  "lead": "Zapraszamy 17 grudnia, godz. 18:00. Filia nr 1 w Kadach. Wstęp wolny!",
+  "url": "https://biblioteka.grodzisk.pl/grudniowy-dyskusyjny-klub-ksiazki-w-kadach/",
+  "published": "2026-12-14",
+  "fetched_at": "2026-12-14T20:53:04+00:00",
+  "event_date": "",
+  "image": "https://biblioteka.grodzisk.pl/wp-content/uploads/2026/12/Instagram-post-127-2-scaled.jpg",
+  "article": {
+   "state": "published",
+   "file": "2026-12-14-dyskusyjny-klub-ksiazki-spotka-sie-17-grudnia-w-filii-nr-1-w-7d996c.md"
+  }
+ },
+ {
   "id": "7a120387727d8049",
   "source": "ck-wydarzenia",
   "source_name": "Centrum Kultury",
@@ -200,7 +217,7 @@
   "source_name": "Centrum Kultury",
   "category": "kultura",
   "title": "Droga Ikony- wernisaż wystawy ikon Renaty Komorowskiej",
-  "lead": "W piątek 18 grudnia zapraszamy na wernisaż wystawy ikon Renaty Komorowskiej. „Droga Ikony” to wystawa będąca zaproszeniem do świata, w którym sztuka spotyka się z duchowością, a…",
+  "lead": "W piątek 18 grudnia o godz. 18.00 zapraszamy na wernisaż wystawy ikon Renaty Komorowskiej. „Droga Ikony” to wystawa będąca zaproszeniem do świata, w którym sztuka spotyka się z…",
   "url": "https://www.centrumkultury.eu/wydarzenie/droga-ikony-wernisaz-wystawy-ikon-renaty-komorowskiej/",
   "published": "2026-12-10",
   "fetched_at": "2026-12-10T19:42:43+00:00",

@@ -60,6 +60,31 @@
   "event_date": "2027-02-08 17:00:00"
  },
  {
+  "id": "94fb9573b4d21c94",
+  "source": "gpa",
+  "source_name": "Grodziskie Przewozy Autobusowe",
+  "category": "transport",
+  "title": "Zawieszenie obsługi przystanków Milanówek Kwiatowa i Milanówek Żukowska dla linii 18 od 14 grudnia 2026 r.",
+  "lead": "Szanowni Pasażerowie, w związku z rozpoczęciem prac przy budowie kanalizacji od 14 grudnia na ok. 6 miesięcy zawiesza się kursowanie autobusów linii 18 ulicą Kwiatową w Milanówku i obsługę przystanków Milanówek Kwiatowa…",
+  "url": "https://gpagrodzisk.pl/aktualnosci/103/",
+  "published": "2026-12-11",
+  "fetched_at": "2026-12-14T02:25:49+00:00",
+  "event_date": "",
+  "image": "",
+  "photo_ai": {
+   "topic": "bus",
+   "picks": [
+    "bus-1",
+    "bus-5",
+    "bus-3"
+   ]
+  },
+  "article": {
+   "state": "published",
+   "file": "2026-12-11-linia-18-bez-obslugi-przystankow-milanowek-kwiatowa-i-milano-94fb95.md"
+  }
+ },
+ {
   "id": "c44e8227acd00c9b",
   "source": "gmina",
   "source_name": "Urząd Miejski w Grodzisku Mazowieckim",

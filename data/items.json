@@ -1,5 +1,29 @@
 [
  {
+  "id": "bfbc7b8fd7fd261b",
+  "source": "powiat",
+  "source_name": "Powiat Grodziski",
+  "category": "powiat",
+  "title": "Powiat Grodziski wspiera rozwój zawodowy nauczycieli",
+  "lead": "",
+  "url": "https://www.powiat-grodziski.pl/aktualnosci/737/",
+  "published": "2026-12-15",
+  "fetched_at": "2026-12-16T04:59:49+00:00",
+  "event_date": "",
+  "image": "",
+  "photo_ai": {
+   "topic": "school",
+   "picks": [
+    "school-1",
+    "school-2"
+   ]
+  },
+  "article": {
+   "state": "published",
+   "file": "2026-12-15-trzy-nauczycielki-z-placowek-powiatu-uzyskaly-stopien-nauczy-bfbc7b.md"
+  }
+ },
+ {
   "id": "c55e857c6ffb5f64",
   "source": "policja",
   "source_name": "Policja – KPP w Grodzisku Mazowieckim",

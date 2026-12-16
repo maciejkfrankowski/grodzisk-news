@@ -1,5 +1,29 @@
 [
  {
+  "id": "c28b93e81bcc2417",
+  "source": "policja",
+  "source_name": "Policja – KPP w Grodzisku Mazowieckim",
+  "category": "bezpieczenstwo",
+  "title": "Bądź widoczny na drodze - Noś odblaski!",
+  "lead": "Grodziscy policjanci przypominają, że każdy pieszy, poruszający się po zmierzchu po drodze, poza obszarem zabudowanym, ma obowiązek używania elementów odblaskowych. Ten niewielki element może uratować pieszemu życie…",
+  "url": "https://grodzisk.policja.gov.pl/pgm/aktualnosci/155063,Badz-widoczny-na-drodze-Nos-odblaski.html",
+  "published": "2026-12-15",
+  "fetched_at": "2026-12-16T07:44:27+00:00",
+  "event_date": "",
+  "image": "",
+  "photo_ai": {
+   "topic": "police",
+   "picks": [
+    "police-2",
+    "police-3"
+   ]
+  },
+  "article": {
+   "state": "published",
+   "file": "2026-12-15-policja-przypomina-pieszym-o-obowiazku-noszenia-odblaskow-po-c28b93.md"
+  }
+ },
+ {
   "id": "bfbc7b8fd7fd261b",
   "source": "powiat",
   "source_name": "Powiat Grodziski",

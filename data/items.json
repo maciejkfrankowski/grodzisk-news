@@ -1,5 +1,30 @@
 [
  {
+  "id": "a4ff1442f5023f03",
+  "source": "gpa",
+  "source_name": "Grodziskie Przewozy Autobusowe",
+  "category": "transport",
+  "title": "Nowe trasy i rozkłady jazdy w 2027 roku",
+  "lead": "Szanowni Pasażerowie, od 1 stycznia 2027 r. zmienia się sieć połączeń Grodziskich Przewozów Autobusowych. Po konsultacjach społecznych i aktualizacji Planu transportowego uruchamiamy nowe linie, wydłużamy trasy…",
+  "url": "https://gpagrodzisk.pl/aktualnosci/104/",
+  "published": "2026-12-17",
+  "fetched_at": "2026-12-17T17:11:18+00:00",
+  "event_date": "",
+  "image": "",
+  "photo_ai": {
+   "topic": "bus",
+   "picks": [
+    "bus-1",
+    "bus-5",
+    "bus-3"
+   ]
+  },
+  "article": {
+   "state": "rejected",
+   "note": "odpowiedź modelu nie do odczytania"
+  }
+ },
+ {
   "id": "c28b93e81bcc2417",
   "source": "policja",
   "source_name": "Policja – KPP w Grodzisku Mazowieckim",

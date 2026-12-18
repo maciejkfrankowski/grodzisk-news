@@ -1,5 +1,17 @@
 [
  {
+  "id": "666ef15618d8f631",
+  "source": "ck-wydarzenia",
+  "source_name": "Centrum Kultury",
+  "category": "kultura",
+  "title": "Spotkanie wigilijne dla samotnych",
+  "lead": "Wigilia dla Samotnych w Grodzisku Mazowieckim. Burmistrz Grodziska Mazowieckiego Tomasz Krupski, Rada Miejska oraz Ośrodek Pomocy Społecznej w Grodzisku Mazowieckim serdecznie…",
+  "url": "https://www.centrumkultury.eu/wydarzenie/spotkanie-wigilijne-dla-samotnych-4/",
+  "published": "2026-12-18",
+  "fetched_at": "2026-12-18T16:43:42+00:00",
+  "event_date": "2026-12-23 10:00:00"
+ },
+ {
   "id": "005c99029fdf9b9a",
   "source": "policja",
   "source_name": "Policja – KPP w Grodzisku Mazowieckim",

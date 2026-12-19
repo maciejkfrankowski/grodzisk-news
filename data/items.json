@@ -1,5 +1,31 @@
 [
  {
+  "id": "8dbc1834cc36c86b",
+  "source": "gpa",
+  "source_name": "Grodziskie Przewozy Autobusowe",
+  "category": "transport",
+  "title": "Szczegóły zmian w Gminie Nadarzyn",
+  "lead": "🚌 Przedstawiamy szczegóły zmian w komunikacji w Gmina Nadarzyn od 1 stycznia 2027! Na grafikach znajdziecie najważniejsze informacje: ✅częstsze kursy do Warszawy, ✅honorowanie biletów ZTM, ✅nowe linie, ✅nowe przystanki…",
+  "url": "https://gpagrodzisk.pl/aktualnosci/105/",
+  "published": "2026-12-18",
+  "fetched_at": "2026-12-19T15:49:46+00:00",
+  "event_date": "",
+  "image": "",
+  "photo_ai": {
+   "topic": "bus",
+   "picks": [
+    "bus-1",
+    "bus-6",
+    "bus-5"
+   ]
+  },
+  "article": {
+   "state": "draft",
+   "file": "2026-12-18-od-1-stycznia-2027-zmiany-w-komunikacji-autobusowej-w-gminie-8dbc18.md",
+   "note": "nazwy spoza komunikatu: Mazowieckiego"
+  }
+ },
+ {
   "id": "58003f030edd330e",
   "source": "gmina",
   "source_name": "Urząd Miejski w Grodzisku Mazowieckim",

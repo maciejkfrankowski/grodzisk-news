@@ -1,5 +1,23 @@
 [
  {
+  "id": "58003f030edd330e",
+  "source": "gmina",
+  "source_name": "Urząd Miejski w Grodzisku Mazowieckim",
+  "category": "miasto",
+  "title": "Gmina podpisała umowę na budowę zadaszonej trybuny",
+  "lead": "Burmistrz Grodziska Mazowieckiego Tomasz Krupski dziś (18.12.2026 r.) podpisał umowę z wykonawcą budowy zadaszonej trybuny na grodziskim Stadionie Miejskim. W ramach inwestycji powstanie także m.in. budynek kas…",
+  "url": "https://grodzisk.pl/2026/12/18/gmina-podpisala-umowe-na-budowe-zadaszonej-trybuny/",
+  "published": "2026-12-18",
+  "fetched_at": "2026-12-19T10:02:47+00:00",
+  "event_date": "",
+  "image": "https://grodzisk.pl/wp-content/uploads/cache/2026/12/4/2227706512.jpg",
+  "article": {
+   "state": "draft",
+   "file": "2026-12-18-gmina-podpisala-umowe-na-budowe-zadaszonej-trybuny-na-stadio-58003f.md",
+   "note": "nazwy spoza komunikatu: Głogowie"
+  }
+ },
+ {
   "id": "666ef15618d8f631",
   "source": "ck-wydarzenia",
   "source_name": "Centrum Kultury",

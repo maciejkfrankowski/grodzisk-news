@@ -1,5 +1,55 @@
 [
  {
+  "id": "b655d6c4e736678a",
+  "source": "gpa",
+  "source_name": "Grodziskie Przewozy Autobusowe",
+  "category": "transport",
+  "title": "Sprzedaż biletów miesięcznych na przełomie roku",
+  "lead": "WAŻNY KOMUNIKAT Dział: GPA - Związek Powiatowo-Gminny",
+  "url": "https://gpagrodzisk.pl/aktualnosci/107/",
+  "published": "2026-12-20",
+  "fetched_at": "2026-12-20T19:57:22+00:00",
+  "event_date": "",
+  "image": "",
+  "photo_ai": {
+   "topic": "bus",
+   "picks": [
+    "bus-6",
+    "bus-1",
+    "bus-2"
+   ]
+  },
+  "article": {
+   "state": "published",
+   "file": "2026-12-20-bilety-miesieczne-sprzedaz-wylaczona-do-konca-roku-wznowieni-b655d6.md"
+  }
+ },
+ {
+  "id": "44f005a91cffffd7",
+  "source": "gpa",
+  "source_name": "Grodziskie Przewozy Autobusowe",
+  "category": "transport",
+  "title": "Od 1 stycznia 2027 r. rozszerzamy honorowanie biletów długookresowych ZTM Warszawa",
+  "lead": "👍Dzięki zmianie taryfowej dot. wspólnego biletu, we wszystkich gminach w których linie obsługuje zarówno GPA jak i ZTM Warszawa, można będzie jeździć od 1 stycznia 2027 roku na jednym bilecie długookresowym ZTM. ✌Dwóch…",
+  "url": "https://gpagrodzisk.pl/aktualnosci/106/",
+  "published": "2026-12-20",
+  "fetched_at": "2026-12-20T19:57:22+00:00",
+  "event_date": "",
+  "image": "",
+  "photo_ai": {
+   "topic": "bus",
+   "picks": [
+    "bus-3",
+    "bus-2",
+    "bus-1"
+   ]
+  },
+  "article": {
+   "state": "published",
+   "file": "2026-12-20-bilety-dlugookresowe-ztm-warszawa-beda-honorowane-na-liniach-44f005.md"
+  }
+ },
+ {
   "id": "8dbc1834cc36c86b",
   "source": "gpa",
   "source_name": "Grodziskie Przewozy Autobusowe",

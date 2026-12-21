@@ -1,5 +1,39 @@
 [
  {
+  "id": "1d5a6b6e674ea972",
+  "source": "gmina",
+  "source_name": "Urząd Miejski w Grodzisku Mazowieckim",
+  "category": "miasto",
+  "title": "XXXVIII Sesja Rady Miejskiej",
+  "lead": "Na podstawie art. 20 ust. 1 ustawy z dnia 8 marca 1990 roku o samorządzie gminnym (t.j. Dz. U. z 2026r. poz. 662 z późn. zm.) zwołuję XXXVIII sesję Rady Miejskiej w Grodzisku Mazowieckim w dniu 21 grudnia 2026 roku…",
+  "url": "https://grodzisk.pl/2026/12/21/xxxviii-sesja-rady-miejskiej/",
+  "published": "2026-12-21",
+  "fetched_at": "2026-12-21T11:49:32+00:00",
+  "event_date": "",
+  "image": "https://grodzisk.pl/wp-content/uploads/2026/12/XXXVIII-Sesja-Rady-Miejskiej-768x456.jpg",
+  "article": {
+   "state": "published",
+   "file": "2026-12-21-xxxviii-sesja-rady-miejskiej-w-grodzisku-mazowieckim-21-grud-1d5a6b.md"
+  }
+ },
+ {
+  "id": "3587830c8f83b389",
+  "source": "gmina",
+  "source_name": "Urząd Miejski w Grodzisku Mazowieckim",
+  "category": "miasto",
+  "title": "Grudniowe wydanie „Bogorii”",
+  "lead": "W grudniowym wydaniu „Bogorii” zapowiadamy kolejną edycję nagrody Żurawie Powiatu Grodziskiego. Tym razem statuetki zostaną przyznane w sześciu kategoriach: Społecznik, Wolontariusz, Organizacja pozarządowa roku, Firma…",
+  "url": "https://grodzisk.pl/2026/12/21/grudniowe-wydanie-bogorii/",
+  "published": "2026-12-21",
+  "fetched_at": "2026-12-21T11:49:32+00:00",
+  "event_date": "",
+  "image": "https://grodzisk.pl/wp-content/uploads/2026/12/Bogoria-nr-364-grudzien-2026-714x456.png",
+  "article": {
+   "state": "published",
+   "file": "2026-12-21-trwa-nabor-zgloszen-do-nagrody-zurawie-powiatu-grodziskiego-358783.md"
+  }
+ },
+ {
   "id": "b655d6c4e736678a",
   "source": "gpa",
   "source_name": "Grodziskie Przewozy Autobusowe",

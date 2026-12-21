@@ -1,5 +1,34 @@
 [
  {
+  "id": "a0fbf60c6a51a304",
+  "source": "policja",
+  "source_name": "Policja – KPP w Grodzisku Mazowieckim",
+  "category": "bezpieczenstwo",
+  "title": "Podczas weekendowych działań wpadło sześciu nietrzeźwych kierowców",
+  "lead": "W ostatni weekend grodziscy policjanci prowadzili wzmożone działania prewencyjno-kontrolne pn. „Trzeźwy kierowca 2026”. Ich celem było eliminowanie z ruchu kierujących, którzy zdecydowali się wsiąść za kierownicę po…",
+  "url": "https://grodzisk.policja.gov.pl/pgm/aktualnosci/155183,Podczas-weekendowych-dzialan-wpadlo-szesciu-nietrzezwych-kierowcow.html",
+  "published": "2026-12-21",
+  "fetched_at": "2026-12-21T20:11:13+00:00",
+  "event_date": "",
+  "image": "https://grodzisk.policja.gov.pl/dokumenty/zalaczniki/170/oryginal/170-313397.jpg",
+  "article": {
+   "state": "rejected",
+   "note": "odpowiedź modelu nie do odczytania"
+  }
+ },
+ {
+  "id": "ff29011793b14fb5",
+  "source": "ck-wydarzenia",
+  "source_name": "Centrum Kultury",
+  "category": "kultura",
+  "title": "Wycieczka do Kopalni soli w Kłodawie dla seniorów",
+  "lead": "We wtorek 12 stycznia zapraszamy na wycieczkę do Kopalni soli w Kłodawie. Osobom zapisanym do Strefy Aktywnego Seniora przysługuje zniżka. Zapisy zaczynamy w poniedziałek 28…",
+  "url": "https://www.centrumkultury.eu/wydarzenie/wycieczka-do-kopalni-soli-w-klodawie-dla-seniorow/",
+  "published": "2026-12-21",
+  "fetched_at": "2026-12-21T20:11:06+00:00",
+  "event_date": "2027-01-12 07:00:00"
+ },
+ {
   "id": "1d5a6b6e674ea972",
   "source": "gmina",
   "source_name": "Urząd Miejski w Grodzisku Mazowieckim",

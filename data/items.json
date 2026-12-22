@@ -1,5 +1,51 @@
 [
  {
+  "id": "2bc236182feea511",
+  "source": "ck-wydarzenia",
+  "source_name": "Centrum Kultury",
+  "category": "kultura",
+  "title": "Rockowisko – 15 edycja Zima’27",
+  "lead": "Zbliża się 15 edycja Rockowiska Grodzisk. Nadchodzący rok 2027 zapowiada się wyjątkowo atrakcyjnie. W sobotę 16 stycznia zagra dla nas jeden z mocniejszych zespołów jakie do tej…",
+  "url": "https://www.centrumkultury.eu/wydarzenie/rockowisko-15-edycja-zima27/",
+  "published": "2026-12-22",
+  "fetched_at": "2026-12-22T17:56:23+00:00",
+  "event_date": "2027-01-16 17:00:00"
+ },
+ {
+  "id": "6fb487c479c4a6e7",
+  "source": "gmina",
+  "source_name": "Urząd Miejski w Grodzisku Mazowieckim",
+  "category": "miasto",
+  "title": "Obowiązek oznakowania punktów schronienia",
+  "lead": "Zarządco, właścicielu budynku, w którym znajduje się Punkt Schronienia. Przypominamy o obowiązku oznakowania takiego miejsca specjalnymi tablicami do końca bieżącego roku. Zarządcy, którym nie udało się jeszcze…",
+  "url": "https://grodzisk.pl/2026/12/22/obowiazek-oznakowania-punktow-schronienia/",
+  "published": "2026-12-22",
+  "fetched_at": "2026-12-22T17:56:17+00:00",
+  "event_date": "",
+  "image": "https://grodzisk.pl/wp-content/uploads/2026/12/schemat-oznakowania-768x456.jpg",
+  "article": {
+   "state": "rejected",
+   "note": "odpowiedź modelu nie do odczytania"
+  }
+ },
+ {
+  "id": "73178d8a0ff144bd",
+  "source": "gmina",
+  "source_name": "Urząd Miejski w Grodzisku Mazowieckim",
+  "category": "miasto",
+  "title": "Nowe nasadzenia w Książenicach",
+  "lead": "W dniu 22.12.2026 r. została podpisana umowa na nowe nasadzenia wzdłuż ulicy E. Marylskiego w Książenicach. Przedmiotem umowy jest realizacja inwestycji pn. „Wzbogacenie bioróżnorodności poprzez utworzenie pasa zieleni…",
+  "url": "https://grodzisk.pl/2026/12/22/nowe-nasadzenia-w-ksiazenicach/",
+  "published": "2026-12-22",
+  "fetched_at": "2026-12-22T17:56:17+00:00",
+  "event_date": "",
+  "image": "https://grodzisk.pl/wp-content/uploads/2026/12/przy-Alei-Eustachego-Marylskiego-w-Ksiazenicach-768x456.jpg",
+  "article": {
+   "state": "published",
+   "file": "2026-12-22-nowe-nasadzenia-wzdluz-ulicy-eustachego-marylskiego-w-ksiaze-73178d.md"
+  }
+ },
+ {
   "id": "683fea468e41e984",
   "source": "policja",
   "source_name": "Policja – KPP w Grodzisku Mazowieckim",

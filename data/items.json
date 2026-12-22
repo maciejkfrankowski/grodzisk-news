@@ -1,5 +1,46 @@
 [
  {
+  "id": "683fea468e41e984",
+  "source": "policja",
+  "source_name": "Policja – KPP w Grodzisku Mazowieckim",
+  "category": "bezpieczenstwo",
+  "title": "Znaczna ilość narkotyków zabezpieczona u 24-latka",
+  "lead": "Zarzut posiadania znacznej ilości substancji psychoaktywnych usłyszał 24-latek ustalony i zatrzymany przez grodziskich kryminalnych. Mężczyzna wpadł podczas działań przygotowanych wobec niego przez policjantów. Przy…",
+  "url": "https://grodzisk.policja.gov.pl/pgm/aktualnosci/155188,Znaczna-ilosc-narkotykow-zabezpieczona-u-24-latka.html",
+  "published": "2026-12-22",
+  "fetched_at": "2026-12-22T11:36:42+00:00",
+  "event_date": "",
+  "image": "https://grodzisk.policja.gov.pl/dokumenty/zalaczniki/170/oryginal/170-313410.jpg",
+  "article": {
+   "state": "published",
+   "file": "2026-12-22-grodziscy-kryminalni-zabezpieczyli-238-gramow-narkotykow-24-683fea.md"
+  }
+ },
+ {
+  "id": "dfcd7b4313932c4e",
+  "source": "powiat",
+  "source_name": "Powiat Grodziski",
+  "category": "powiat",
+  "title": "Wesołych Świąt i Szczęśliwego Nowego Roku!",
+  "lead": "",
+  "url": "https://www.powiat-grodziski.pl/aktualnosci/738/",
+  "published": "2026-12-22",
+  "fetched_at": "2026-12-22T11:36:27+00:00",
+  "event_date": "",
+  "image": "",
+  "photo_ai": {
+   "topic": "celebration",
+   "picks": [
+    "celebration-4",
+    "celebration-1"
+   ]
+  },
+  "article": {
+   "state": "skipped",
+   "note": "krótki komunikat (284 znaków)"
+  }
+ },
+ {
   "id": "a0fbf60c6a51a304",
   "source": "policja",
   "source_name": "Policja – KPP w Grodzisku Mazowieckim",

@@ -1,5 +1,52 @@
 [
  {
+  "id": "9b29b4589f9e7676",
+  "source": "ck",
+  "source_name": "Centrum Kultury – ogłoszenia",
+  "category": "kultura",
+  "title": "Zapisy na „FERIE W CENTRUM KULTURY 2027”",
+  "lead": "Zapisy na „FERIE W CENTRUM KULTURY 2027” ruszają 07.01.2027 r. (od północy) wyłącznie poprzez formularz, który będzie dostępny na stronie https://www.centrumkultury.eu/ Ilość miejsc jest ograniczona, grupy są…",
+  "url": "https://www.centrumkultury.eu/zapisy-na-ferie-w-centrum-kultury-2027/",
+  "published": "2026-12-28",
+  "fetched_at": "2026-12-28T13:06:47+00:00",
+  "event_date": "",
+  "image": "https://www.centrumkultury.eu/wp-content/uploads/2026/12/ferielato-w-ck.png",
+  "article": {
+   "state": "draft",
+   "file": "2026-12-28-zapisy-na-ferie-w-centrum-kultury-2027-ruszaja-7-stycznia-9b29b4.md",
+   "note": "nazwy spoza komunikatu: Liczba"
+  }
+ },
+ {
+  "id": "98654ee1c6fa91bd",
+  "source": "ck-wydarzenia",
+  "source_name": "Centrum Kultury",
+  "category": "kultura",
+  "title": "Zapisy na „FERIE W CENTRUM KULTURY 2027”",
+  "lead": "Centrum Kultury · Zapisy na „FERIE W CENTRUM KULTURY 2027” ruszają 07.01.2027 r. (od północy) wyłącznie poprzez formularz, który będzie dostępny na stronie https://www.centrumkultury.eu/ Ilość…",
+  "url": "https://www.centrumkultury.eu/wydarzenie/zapisy-na-ferie-w-centrum-kultury-2027/",
+  "published": "2026-12-28",
+  "fetched_at": "2026-12-28T13:06:46+00:00",
+  "event_date": "2026-12-28 00:00:00"
+ },
+ {
+  "id": "68b8021479a914ef",
+  "source": "gmina",
+  "source_name": "Urząd Miejski w Grodzisku Mazowieckim",
+  "category": "miasto",
+  "title": "Godziny pracy Urzędu Miejskiego – 31.12.2026",
+  "lead": "Szanowni Państwo, uprzejmie informujemy, że w dniu 31 grudnia 2026 r. (SYLWESTER) Urząd Miejski w Grodzisku Mazowieckim będzie czynny w godzinach: 8.00 – 14.00 Kasa urzędu będzie czynna do godz. 11.00 Szczęśliwego…",
+  "url": "https://grodzisk.pl/2026/12/28/godziny-pracy-urzedu-miejskiego-31-12-2025/",
+  "published": "2026-12-28",
+  "fetched_at": "2026-12-28T13:06:40+00:00",
+  "event_date": "",
+  "image": "https://grodzisk.pl/wp-content/uploads/2026/12/Sylwester-2026-768x456.png",
+  "article": {
+   "state": "skipped",
+   "note": "krótki komunikat (226 znaków)"
+  }
+ },
+ {
   "id": "309b01e2507dcf56",
   "source": "policja",
   "source_name": "Policja – KPP w Grodzisku Mazowieckim",

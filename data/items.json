@@ -1,5 +1,87 @@
 [
  {
+  "id": "9911e6fdbd52178c",
+  "source": "ck-wydarzenia",
+  "source_name": "Centrum Kultury",
+  "category": "kultura",
+  "title": "Zapisy na „FERIE W CENTRUM KULTURY 2027”",
+  "lead": "Centrum Kultury · Zapisy na „FERIE W CENTRUM KULTURY 2027” ruszają 07.01.2027 r. (od północy) wyłącznie poprzez formularz, który będzie dostępny na stronie https://www.centrumkultury.eu/ Ilość…",
+  "url": "https://www.centrumkultury.eu/wydarzenie/zapisy-na-ferie-w-centrum-kultury-2027-2/",
+  "published": "2026-12-29",
+  "fetched_at": "2026-12-29T18:44:22+00:00",
+  "event_date": "2027-01-07 00:00:00"
+ },
+ {
+  "id": "b64cc885775156a0",
+  "source": "ck-wydarzenia",
+  "source_name": "Centrum Kultury",
+  "category": "kultura",
+  "title": "Wernisaż wystawy poplenerowej „Lato w Kazimierzu Dolnym”",
+  "lead": "W chłodne i ciemne zimowe dni zapraszamy do słonecznego, sierpniowego Kazimierza Dolnego, gdzie latem 2026 roku dwa zaprzyjaźnione stowarzyszenia – Grodziskie Stowarzyszenie…",
+  "url": "https://www.centrumkultury.eu/wydarzenie/wernisaz-wystawy-poplenerowej-lato-w-kazimierzu-dolnym/",
+  "published": "2026-12-29",
+  "fetched_at": "2026-12-29T18:44:22+00:00",
+  "event_date": "2027-01-08 18:00:00"
+ },
+ {
+  "id": "3fc9f201c0ba271b",
+  "source": "ck-wydarzenia",
+  "source_name": "Centrum Kultury",
+  "category": "kultura",
+  "title": "Zrób Dziadkom prezent!",
+  "lead": "17 stycznia w niedzielę zapraszamy wszystkie dzieciaki do Mediateki na warsztaty plastyczne i koncert. Z okazji nadchodzącego Dnia Babci i Dziadka, z pomocą instruktorów z Centrum…",
+  "url": "https://www.centrumkultury.eu/wydarzenie/zrob-dziadkom-prezent/",
+  "published": "2026-12-29",
+  "fetched_at": "2026-12-29T18:44:22+00:00",
+  "event_date": "2027-01-17 13:00:00"
+ },
+ {
+  "id": "292cbd6e50898d9a",
+  "source": "ck-wydarzenia",
+  "source_name": "Centrum Kultury",
+  "category": "kultura",
+  "title": "Wycieczka do Kopalni soli w Wieliczce dla mieszkańców",
+  "lead": "W sobotę 23 stycznia zapraszamy na wycieczkę do Kopalni soli w Wieliczce. Wycieczka adresowana jest do mieszkańców Gminy Grodzisk Mazowiecki. Dzieciom do 18 roku życia przysługuje…",
+  "url": "https://www.centrumkultury.eu/wydarzenie/wycieczka-do-kopalni-soli-w-wieliczce-dla-mieszkancow/",
+  "published": "2026-12-29",
+  "fetched_at": "2026-12-29T18:44:22+00:00",
+  "event_date": "2027-01-23 07:00:00"
+ },
+ {
+  "id": "0a236adf308ec9f6",
+  "source": "gmina",
+  "source_name": "Urząd Miejski w Grodzisku Mazowieckim",
+  "category": "miasto",
+  "title": "Wózek dla pierwszego mieszkańca urodzonego w 2027r.",
+  "lead": "Tradycyjnie już od 2009 r., pierwszy mały mieszkaniec urodzony po Nowym Roku otrzyma wózek od Urzędu Miejskiego w Grodzisku Mazowieckim! Noworoczny prezent to wózek wielofunkcyjny 3 w 1. Otrzymanie wózka nie jest…",
+  "url": "https://grodzisk.pl/2026/12/29/wozek-dla-pierwszego-mieszkanca-urodzonego-w-2027r/",
+  "published": "2026-12-29",
+  "fetched_at": "2026-12-29T18:44:14+00:00",
+  "event_date": "",
+  "image": "https://grodzisk.pl/wp-content/uploads/2026/12/Wozek-2027-768x456.png",
+  "article": {
+   "state": "published",
+   "file": "2026-12-29-wozek-dla-pierwszego-mieszkanca-urodzonego-w-2027-roku-0a236a.md"
+  }
+ },
+ {
+  "id": "2771407790ebd24c",
+  "source": "gmina",
+  "source_name": "Urząd Miejski w Grodzisku Mazowieckim",
+  "category": "miasto",
+  "title": "Kolejni nauczyciele mianowani!",
+  "lead": "Wczoraj, 28 grudnia 2026 r., w Niespodziance odbyła się uroczystość wręczenia aktów nadania stopnia awansu zawodowego nauczyciela mianowanego nauczycielom grodziskich placówek oświatowych, którzy przystąpili do egzaminu…",
+  "url": "https://grodzisk.pl/2026/12/29/kolejni-nauczyciele-mianowani/",
+  "published": "2026-12-29",
+  "fetched_at": "2026-12-29T18:44:14+00:00",
+  "event_date": "",
+  "image": "https://grodzisk.pl/wp-content/uploads/cache/2026/12/Mianowanie-nauczycieli-28_12_26-4-scaled/1670358232.jpeg",
+  "article": {
+   "state": "published",
+   "file": "2026-12-29-nauczyciele-z-grodziskich-placowek-otrzymali-stopien-nauczyc-277140.md"
+  }
+ },
+ {
   "id": "f1172160c50d6ff0",
   "source": "ck-wydarzenia",
   "source_name": "Centrum Kultury",

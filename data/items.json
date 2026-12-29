@@ -1,5 +1,29 @@
 [
  {
+  "id": "f1172160c50d6ff0",
+  "source": "ck-wydarzenia",
+  "source_name": "Centrum Kultury",
+  "category": "kultura",
+  "title": "Start zapisów na Ferie w Mediatece 2027",
+  "lead": "W czwartek 7 stycznia 2027 r. ruszają zapisy na Ferie w Mediatece. Zapisy na Ferie w Mediatece 2027 ruszają 07.01.2027 r. (od północy z 6 na 7 stycznia) wyłącznie poprzez…",
+  "url": "https://www.centrumkultury.eu/wydarzenie/start-zapisow-na-ferie-w-mediatece-2027/",
+  "published": "2026-12-29",
+  "fetched_at": "2026-12-29T00:35:53+00:00",
+  "event_date": "2027-01-07 00:00:00"
+ },
+ {
+  "id": "193103be6e7aff47",
+  "source": "ck-wydarzenia",
+  "source_name": "Centrum Kultury",
+  "category": "kultura",
+  "title": "Kino dla Seniora – „Violetta Villas”",
+  "lead": "Centrum Kultury · Zapraszamy 17.02.2027 o g. 13.30 na Kino dla Seniora i film „Violetta Villas” To historia najsłynniejszej w historii polskiej divy muzycznej, którą talent i pasja wyniosły na…",
+  "url": "https://www.centrumkultury.eu/wydarzenie/kino-dla-seniora-violetta-villas/",
+  "published": "2026-12-29",
+  "fetched_at": "2026-12-29T00:35:53+00:00",
+  "event_date": "2027-02-17 13:30:00"
+ },
+ {
   "id": "61e9bf352402e5f2",
   "source": "policja",
   "source_name": "Policja – KPP w Grodzisku Mazowieckim",
